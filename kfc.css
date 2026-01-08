@@ -1,0 +1,16 @@
+button:hover{
+    background-color: rgb(116, 114, 114);
+    transition: 0.8s;
+    opacity: 0.8;
+}
+
+footer{
+    background-color: rgba(91, 26, 26, 0.791);
+    display: flex;
+    justify-content: center;
+}
+
+footer img{
+    height: 220px;
+    width: 410px;
+}
